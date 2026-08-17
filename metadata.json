@@ -1,0 +1,6 @@
+{
+  "name": "Leonardo Contabilidade Estratégica",
+  "description": "Site de alta conversão para Leonardo Contabilidade - Soluções contábeis inteligentes, planejamento tributário, simuladores interativos e resultados reais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
